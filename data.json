@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {
+      "id": "c1",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": "w1", "title": "Widget 1", "text": "Sample widget text" },
+        { "id": "w2", "title": "Widget 2", "text": "Another widget text" }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "IAM Dashboard",
+      "widgets": []
+    }
+  ]
+}
